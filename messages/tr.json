@@ -2,6 +2,7 @@
   "nav": {
     "home": "Ana Sayfa",
     "whatIsOssd": "OSSD Nedir?",
+    "ossdReliability": "OSSD Güvenilirliği",
     "certWhyChoose": "Neden Seçmelisiniz?",
     "certPrograms": "Mevcut Programlar",
     "certCohort": "Kohort Yolculuğu",
@@ -541,7 +542,8 @@
       "howToGet": "Kanada Lise Diploması Nasıl Alınır?",
       "ossdBenefits": "OSSD Avantajları",
       "tvoGuide": "TVO ve TVO ILC Nedir?",
-      "financialLiteracy": "Kanada’da Finansal Okuryazarlık"
+      "financialLiteracy": "Kanada’da Finansal Okuryazarlık",
+      "ossdReliability": "OSSD Güvenilirliği ve TVO ILC Farkı"
     },
     "pathway": "Eğitim Yolu",
     "links": {

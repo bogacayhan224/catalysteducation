@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "whatIsOssd": "What is OSSD?",
+    "ossdReliability": "OSSD Reliability",
     "certWhyChoose": "Why Choose Us?",
     "certPrograms": "Available Programs",
     "certCohort": "Cohort Journey",
@@ -541,7 +542,8 @@
       "howToGet": "How to Get a Canadian High School Diploma",
       "ossdBenefits": "Benefits of the OSSD",
       "tvoGuide": "What Is TVO and TVO ILC?",
-      "financialLiteracy": "Financial Literacy in Ontario"
+      "financialLiteracy": "Financial Literacy in Ontario",
+      "ossdReliability": "OSSD Reliability and the TVO ILC Difference"
     },
     "pathway": "The Pathway",
     "links": {

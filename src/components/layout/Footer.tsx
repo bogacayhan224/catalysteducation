@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
 import { useConsent } from "@/contexts/ConsentContext";
 import { financialLiteracyPaths } from "@/lib/financial-literacy-paths";
+import { isReliabilityPublished, reliabilityPaths } from "@/lib/ossd-reliability";
 
 export function Footer() {
   const t = useTranslations("footer");
@@ -73,6 +74,14 @@ export function Footer() {
           >
             {t("guideLinks.financialLiteracy")}
           </Link>
+          {isReliabilityPublished() && (
+            <Link
+              href={locale === "tr" ? reliabilityPaths.tr : reliabilityPaths.en}
+              className="text-sm text-warm-600 hover:text-brand-500 transition-colors"
+            >
+              {t("guideLinks.ossdReliability")}
+            </Link>
+          )}
         </div>
 
         {/* Organization */}

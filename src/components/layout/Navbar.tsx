@@ -3,10 +3,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect, useRef } from "react";
-import { Menu, X, Globe, ChevronDown, GraduationCap, ArrowRight } from "lucide-react";
+import { Menu, X, Globe, ChevronDown, GraduationCap, ArrowRight, ShieldCheck } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { financialLiteracyPaths } from "@/lib/financial-literacy-paths";
-import { reliabilityPaths } from "@/lib/ossd-reliability";
+import { isReliabilityPublished, reliabilityPaths } from "@/lib/ossd-reliability";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter, usePathname } from "next/navigation";
 
@@ -17,9 +17,9 @@ export function Navbar() {
   const pathname = usePathname();
   const isFinancialLiteracyGuide = pathname === financialLiteracyPaths.tr || pathname === financialLiteracyPaths.en;
   const isReliabilityGuide = pathname === reliabilityPaths.tr || pathname === reliabilityPaths.en;
-  // Keep the compact menu on long-form guides until the full menu fits.
-  const showDesktop = (isFinancialLiteracyGuide || isReliabilityGuide) ? "xl:flex" : "md:flex";
-  const hideMobile = (isFinancialLiteracyGuide || isReliabilityGuide) ? "xl:hidden" : "md:hidden";
+  // Preserve the existing financial-literacy breakpoint; other pages share the standard navbar.
+  const showDesktop = isFinancialLiteracyGuide ? "xl:flex" : "md:flex";
+  const hideMobile = isFinancialLiteracyGuide ? "xl:hidden" : "md:hidden";
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [diplomaOpen, setDiplomaOpen] = useState(false);
@@ -127,6 +127,19 @@ export function Navbar() {
                   </div>
                   <span className="text-sm font-medium text-warm-800">{t("whatIsOssd")}</span>
                 </Link>
+                {isReliabilityPublished() && (
+                  <Link
+                    href={locale === "tr" ? reliabilityPaths.tr : reliabilityPaths.en}
+                    onClick={() => setDiplomaOpen(false)}
+                    aria-current={isReliabilityGuide ? "page" : undefined}
+                    className="flex items-center gap-3 p-3 rounded-xl hover:bg-warm-100 transition-colors group"
+                  >
+                    <div className="h-8 w-8 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                      <ShieldCheck aria-hidden="true" className="h-4 w-4 text-brand-500" />
+                    </div>
+                    <span className="text-sm font-medium text-warm-800">{t("ossdReliability")}</span>
+                  </Link>
+                )}
                 <Link
                   href={localePath("/diploma#how-it-works")}
                   onClick={() => setDiplomaOpen(false)}
@@ -270,6 +283,16 @@ export function Navbar() {
                 {locale === "en" ? "Canadian High School Diploma" : "Kanada Lise Diploması"} →
               </Link>
               <Link href={localePath("/diploma#what-is-ossd")} className="py-2.5 text-sm text-warm-700 hover:text-warm-800" onClick={() => { setIsOpen(false); setMobileDiplomaOpen(false); }}>{t("whatIsOssd")}</Link>
+              {isReliabilityPublished() && (
+                <Link
+                  href={locale === "tr" ? reliabilityPaths.tr : reliabilityPaths.en}
+                  className="py-2.5 text-sm text-warm-700 hover:text-warm-800"
+                  aria-current={isReliabilityGuide ? "page" : undefined}
+                  onClick={() => { setIsOpen(false); setMobileDiplomaOpen(false); }}
+                >
+                  {t("ossdReliability")}
+                </Link>
+              )}
               <Link href={localePath("/diploma#how-it-works")} className="py-2.5 text-sm text-warm-700 hover:text-warm-800" onClick={() => { setIsOpen(false); setMobileDiplomaOpen(false); }}>{t("howItWorks")}</Link>
               <Link href={localePath("/diploma#why-ossd-matters")} className="py-2.5 text-sm text-warm-700 hover:text-warm-800" onClick={() => { setIsOpen(false); setMobileDiplomaOpen(false); }}>{t("whyOssdMatters")}</Link>
               <Link href={localePath("/diploma#catalyst-difference")} className="py-2.5 text-sm text-warm-700 hover:text-warm-800" onClick={() => { setIsOpen(false); setMobileDiplomaOpen(false); }}>{t("catalystDifference")}</Link>
