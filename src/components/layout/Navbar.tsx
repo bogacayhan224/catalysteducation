@@ -6,6 +6,7 @@ import { useState, useEffect, useRef } from "react";
 import { Menu, X, Globe, ChevronDown, GraduationCap, ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { financialLiteracyPaths } from "@/lib/financial-literacy-paths";
+import { reliabilityPaths } from "@/lib/ossd-reliability";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter, usePathname } from "next/navigation";
 
@@ -15,9 +16,10 @@ export function Navbar() {
   const router = useRouter();
   const pathname = usePathname();
   const isFinancialLiteracyGuide = pathname === financialLiteracyPaths.tr || pathname === financialLiteracyPaths.en;
-  // Keep the compact menu on this guide until the full menu fits.
-  const showDesktop = isFinancialLiteracyGuide ? "xl:flex" : "md:flex";
-  const hideMobile = isFinancialLiteracyGuide ? "xl:hidden" : "md:hidden";
+  const isReliabilityGuide = pathname === reliabilityPaths.tr || pathname === reliabilityPaths.en;
+  // Keep the compact menu on long-form guides until the full menu fits.
+  const showDesktop = (isFinancialLiteracyGuide || isReliabilityGuide) ? "xl:flex" : "md:flex";
+  const hideMobile = (isFinancialLiteracyGuide || isReliabilityGuide) ? "xl:hidden" : "md:hidden";
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [diplomaOpen, setDiplomaOpen] = useState(false);
@@ -48,7 +50,7 @@ export function Navbar() {
 
   const switchLocale = () => {
     const nextLocale = locale === "en" ? "tr" : "en";
-    const newPath = isFinancialLiteracyGuide ? financialLiteracyPaths[nextLocale] : pathname.replace(`/${locale}`, `/${nextLocale}`);
+    const newPath = isFinancialLiteracyGuide ? financialLiteracyPaths[nextLocale] : isReliabilityGuide ? reliabilityPaths[nextLocale] : pathname.replace(`/${locale}`, `/${nextLocale}`);
     router.push(newPath);
   };
 

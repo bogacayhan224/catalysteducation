@@ -1,3 +1,4 @@
+import { RelatedReliabilityGuide } from "@/components/guides/ossd-reliability/RelatedGuide";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -289,6 +290,7 @@ export function FinancialLiteracyArticle({ locale }: { locale: Locale }) {
           </div>
         </section>
       </article>
+      <RelatedReliabilityGuide locale={locale}/>
       <TurkishGuideCTA {...article.cta} locale={locale} trackWhatsApp />
     </main>
   );

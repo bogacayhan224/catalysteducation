@@ -1,3 +1,4 @@
+import { RelatedReliabilityGuide } from "@/components/guides/ossd-reliability/RelatedGuide";
 import type { Metadata } from "next";
 import { ogImage } from "@/lib/og";
 import Link from "next/link";
@@ -784,6 +785,8 @@ export default async function WhatIsTvoAndTvoIlcPage() {
             </div>
           </div>
         </section>
+
+        <RelatedReliabilityGuide locale="en"/>
 
         {/* ── FINAL CTA ── */}
         <section className="w-full py-16 md:py-24 bg-warm-100 border-t border-warm-300">

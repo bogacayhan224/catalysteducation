@@ -1,6 +1,8 @@
 import { MetadataRoute } from "next";
 import { financialLiteracyPaths } from "@/lib/financial-literacy-paths";
 
+import { reliabilitySitemapEntries } from "@/lib/ossd-reliability";
+
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.catalysteducation.ca";
 
@@ -19,6 +21,7 @@ const routes = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const reliabilityEntries = reliabilitySitemapEntries();
   const symmetric = locales.flatMap((locale) =>
     routes.map(({ path, priority, changeFrequency }) => ({
       url: `${SITE_URL}/${locale}${path}`,
@@ -75,14 +78,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Guide hubs
     {
       url: `${SITE_URL}/tr/rehberler`,
-      lastModified: new Date("2026-04-05"),
+      lastModified: reliabilityEntries[0]?.lastModified ?? new Date("2026-04-05"),
       changeFrequency: "weekly",
       priority: 0.8,
       alternates: { languages: { tr: `${SITE_URL}/tr/rehberler`, en: `${SITE_URL}/en/guides` } },
     },
     {
       url: `${SITE_URL}/en/guides`,
-      lastModified: new Date("2026-04-05"),
+      lastModified: reliabilityEntries[0]?.lastModified ?? new Date("2026-04-05"),
       changeFrequency: "weekly",
       priority: 0.8,
       alternates: { languages: { tr: `${SITE_URL}/tr/rehberler`, en: `${SITE_URL}/en/guides` } },
@@ -174,5 +177,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  return [...symmetric, ...landingPages, ...pillarPages];
+  return [...symmetric, ...landingPages, ...pillarPages, ...reliabilityEntries];
 }

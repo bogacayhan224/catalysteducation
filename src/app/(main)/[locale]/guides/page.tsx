@@ -1,3 +1,6 @@
+import { TurkishGuideCard } from "@/components/ui/TurkishGuideCard";
+import { reliabilityGuideCard } from "@/components/guides/ossd-reliability/RelatedGuide";
+import { isReliabilityVisible } from "@/lib/ossd-reliability";
 import { englishGuides as guides } from "@/lib/english-guides";
 import type { Metadata } from "next";
 import { ogImage } from "@/lib/og";
@@ -142,6 +145,7 @@ export default async function GuidesPage() {
           <div className="container px-4 md:px-6 mx-auto max-w-[1280px]">
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {isReliabilityVisible() && <TurkishGuideCard guide={reliabilityGuideCard("en")} locale="en"/>}
               {guides.map((guide) =>
                 guide.live ? (
                   <Link
