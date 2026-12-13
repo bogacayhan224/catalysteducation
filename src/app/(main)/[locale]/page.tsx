@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
+import { getLocale } from "next-intl/server";
 import { ogImage } from "@/lib/og";
 import { Hero } from "@/components/sections/Hero";
 import { TrustSection } from "@/components/sections/TrustSection";
+import { FeaturedResearch } from "@/components/sections/FeaturedResearch";
+import { AcademicReviewSection } from "@/components/sections/AcademicReviewSection";
 import { ValueProp } from "@/components/sections/ValueProp";
 import { Process } from "@/components/sections/Process";
 import { AudiencePathways } from "@/components/sections/AudiencePathways";
@@ -23,8 +26,8 @@ export async function generateMetadata({
     ? "Canadian High School Diploma in Turkey | Catalyst Education"
     : "Kanada Lise Diploması (OSSD - Ontario Secondary School Diploma) Türkiye | Catalyst Education";
   const description = isEn
-    ? "Earn an Ontario Secondary School Diploma (OSSD) from Turkey with official TVO ILC support. 100% online, government-recognized Canadian diploma."
-    : "Türkiye'den %100 online Ontario Secondary School Diploma (OSSD) alın. TVO ILC'nin Türkiye yetkili temsilcisi. Kanada hükümeti onaylı lise diploması.";
+    ? "Explore the TVO ILC OSSD pathway from Türkiye with Catalyst Education: sourced research, local student support and a free academic preliminary review."
+    : "Türkiye’den TVO ILC OSSD yolunu keşfedin. Catalyst Education ile kaynaklandırılmış rehberler, yerel öğrenci desteği ve ücretsiz akademik ön değerlendirme.";
   const url = `${SITE_URL}/${locale}`;
 
   return {
@@ -54,7 +57,7 @@ const orgSchema = {
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
   description:
-    "TVO ILC yetkili temsilcisi olarak Türkiye'den Ontario lise diploması (OSSD) imkânı sunan eğitim kurumu.",
+    "TVO ILC OSSD programı için yerel öğrenci desteği ve kaynaklandırılmış Kanada eğitim rehberleri sunan Catalyst Education.",
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "customer support",
@@ -62,19 +65,27 @@ const orgSchema = {
   },
 };
 
-export default function Home() {
+export default async function Home() {
+  const locale = await getLocale();
+  const localizedOrgSchema = {
+    ...orgSchema,
+    description: locale === "en"
+      ? "Catalyst Education provides local student support for the TVO ILC OSSD pathway and sourced guides to Canadian education."
+      : orgSchema.description,
+  };
   return (
     <div className="flex flex-col min-h-screen">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(localizedOrgSchema) }}
       />
       <main className="flex-1">
-        {/* 1. Hero — OSSD diploma, primary offer, lead form */}
+        {/* Hero — diploma pathway and preliminary review offer */}
         <Hero />
 
-        {/* 2. Trust — TVO ILC authorization & credibility */}
+        {/* Institutional evidence, then the published research guide */}
         <TrustSection />
+        <FeaturedResearch />
 
         {/* 3. Value Props — diploma benefits */}
         <ValueProp />
@@ -89,6 +100,7 @@ export default function Home() {
 
         {/* 6. Audience Pathways — 2-card segment selector */}
         <AudiencePathways />
+        <AcademicReviewSection />
 
         {/* 6. Certificates Intro — Ontario Tech / Brilliant Catalyst programs */}
         {/* <CertificatesIntro /> */}

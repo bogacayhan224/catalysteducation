@@ -41,9 +41,10 @@ export async function generateMetadata({
 }
 import {
   ShieldCheck, Globe, Monitor, Users, GraduationCap,
-  ArrowRight, Check, Info, MessageCircle, MapPin
+  ArrowRight, Check, MessageCircle, MapPin
 } from "lucide-react";
 import { LeadForm } from "@/components/sections/LeadForm";
+import { DiplomaResponsibilities } from "@/components/sections/DiplomaResponsibilities";
 import { FAQ } from "@/components/sections/FAQ";
 import { Process } from "@/components/sections/Process";
 
@@ -78,12 +79,13 @@ export default async function DiplomaPage() {
       : "Türkiye'den tamamen online olarak tanınan bir Kanada lise diploması edinin. Yerel Türkçe destek ile resmi TVO ILC yetkili programı.",
     provider: {
       "@type": "Organization",
-      name: "Catalyst Education",
-      url: SITE_URL,
+      name: "TVO Independent Learning Centre (TVO ILC)",
+      url: "https://www.ilc.org",
     },
     educationalCredentialAwarded: "Ontario Secondary School Diploma (OSSD)",
-    courseMode: "online",
-    inLanguage: isEn ? "en" : "tr",
+    hasCourseInstance: { "@type": "CourseInstance", courseMode: "online" },
+    // Course delivery language is independent of this page’s locale.
+    inLanguage: "en",
     url: `${SITE_URL}/${locale}/diploma`,
   };
 
@@ -108,7 +110,7 @@ export default async function DiplomaPage() {
           <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-info-100/60 rounded-full blur-3xl -translate-x-1/4 translate-y-1/4 pointer-events-none" />
 
           <div className="container relative z-10 px-4 md:px-6 mx-auto max-w-[1280px]">
-            <div className="grid lg:grid-cols-[3fr_2fr] gap-12 lg:gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-12 lg:gap-16 items-center">
 
               {/* Left */}
               <div className="flex flex-col gap-7">
@@ -158,16 +160,18 @@ export default async function DiplomaPage() {
 
               {/* Right: Lead Form */}
               <div className="w-full max-w-md mx-auto lg:mx-0 lg:ml-auto">
-                <LeadForm />
+                <LeadForm defaultProgramType="diploma" />
               </div>
             </div>
           </div>
         </section>
 
+        <DiplomaResponsibilities />
+
         {/* ── WHAT IS THE OSSD ── */}
         <section id="what-is-ossd" className="w-full py-20 md:py-28 bg-white border-t border-warm-300">
           <div className="container mx-auto px-4 md:px-6 max-w-[1280px]">
-            <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
               <div>
                 <h2 className="text-3xl md:text-4xl font-bold text-warm-800 mb-6">{t("whatTitle")}</h2>
                 <div className="space-y-5 text-warm-700 leading-relaxed text-lg">
@@ -223,7 +227,7 @@ export default async function DiplomaPage() {
             <div className="text-center mb-14 space-y-3">
               <h2 className="text-3xl md:text-4xl font-bold text-warm-800">{t("forWhoTitle")}</h2>
             </div>
-            <div className="grid md:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {forWhoItems.map((key) => (
                 <div key={key} className="bg-white rounded-3xl border border-warm-200 p-8 hover:shadow-md transition-shadow">
                   <div className="h-10 w-10 rounded-xl bg-brand-50 flex items-center justify-center mb-5">
@@ -266,7 +270,7 @@ export default async function DiplomaPage() {
         {/* ── HOW CATALYST SUPPORTS YOU ── */}
         <section id="catalyst-difference" className="w-full py-20 md:py-28 bg-white border-t border-warm-300">
           <div className="container mx-auto px-4 md:px-6 max-w-[1280px]">
-            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               <div>
                 <h2 className="text-3xl md:text-4xl font-bold text-warm-800 mb-4">{t("supportTitle")}</h2>
                 <p className="text-warm-700 leading-relaxed text-lg mb-8">{t("supportDesc")}</p>
@@ -311,7 +315,7 @@ export default async function DiplomaPage() {
         {/* ── FINAL CTA ── */}
         <section className="w-full py-20 md:py-28 bg-warm-100 border-t border-warm-300">
           <div className="container mx-auto px-4 md:px-6 max-w-[1280px]">
-            <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
               <div className="flex flex-col gap-6">
                 <h2 className="text-3xl md:text-4xl font-bold leading-tight text-warm-800">{t("ctaTitle")}</h2>
                 <p className="text-warm-700 text-lg leading-relaxed">{t("ctaSubtitle")}</p>
@@ -330,7 +334,7 @@ export default async function DiplomaPage() {
                 </div>
               </div>
               <div>
-                <LeadForm />
+                <LeadForm defaultProgramType="diploma" />
               </div>
             </div>
           </div>

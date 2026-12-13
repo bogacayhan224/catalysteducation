@@ -31,9 +31,9 @@
   "hero": {
     "badge": "Ontario distance learning institution TVO ILC • Authorized administrative representative in Türkiye",
     "title": "While continuing your education in Türkiye",
-    "titleHighlight": "Earn your Canadian high school diploma",
-    "subtitle": "Your student progresses to Ontario standards while maintaining their current school routine. The program runs fully online with a structured academic timeline.",
-    "ctaPrimary": "Get a Free Consultation",
+    "titleHighlight": "Earn your Canadian high school diploma.",
+    "subtitle": "A trusted academic pathway to a Canadian high school diploma with TVO ILC, the Ontario Ministry of Education’s designated distance education partner. Continue at your school in Türkiye with a personalised study plan and local student support.",
+    "ctaPrimary": "Free Academic Preliminary Review",
     "ctaWhatsApp": "Quick Info via WhatsApp",
     "ctaSecondary": "How Does It Work?",
     "trustItem1": "Official Ontario Education System",
@@ -73,7 +73,12 @@
     "phoneInvalid": "Please enter a valid phone number.",
     "emailInvalid": "Please enter a valid email address.",
     "programRequired": "Please select a program.",
-    "privacyRequired": "You must accept the privacy policy to continue."
+    "privacyRequired": "You must accept the privacy policy to continue.",
+    "dualDiplomaTitle": "Dual diploma pathway:",
+    "dualDiplomaNote": "Students can pursue the OSSD alongside their current schooling. Additional workload and graduation requirements are planned individually.",
+    "countryCode": "Country calling code",
+    "emailRequired": "Email",
+    "gradeRequired": "Student Grade"
   },
   "problem": {
     "title": "The Challenges Families Face",
@@ -125,7 +130,7 @@
     "features": {
       "international": {
         "title": "School Stays the Same",
-        "description": "Your student keeps their current school routine while pursuing the Canadian diploma pathway in parallel. No disruption to their social life or academic schedule."
+        "description": "Students can continue their current schooling while pursuing a Canadian diploma pathway. Additional workload and study time are planned together."
       },
       "remote": {
         "title": "Fully Online Structure",
@@ -154,11 +159,11 @@
       {
         "title": "Transcript & Curriculum Review",
         "desc1": "The student's existing transcripts and their school's curriculum are reviewed in detail.",
-        "desc2": "This determines which courses will be credited and which must be completed to graduate."
+        "desc2": "Catalyst Education helps prepare documents; TVO ILC makes formal credit equivalency decisions."
       },
       {
         "title": "Equivalency & Academic Planning",
-        "desc1": "Based on the assessment, a personalized credit plan is created for the student's Canadian High School Diploma.",
+        "desc1": "A plan for the student’s remaining courses is developed based on TVO ILC’s formal assessment.",
         "desc2": "This plan is fully tailored to the student's individual academic history."
       },
       {
@@ -173,7 +178,7 @@
       },
       {
         "title": "Graduation",
-        "desc1": "Students who successfully complete the required courses earn the Ontario Secondary School Diploma.",
+        "desc1": "TVO ILC awards the OSSD to students who meet all applicable graduation requirements.",
         "desc2": ""
       }
     ]
@@ -220,19 +225,29 @@
     "ctaText": "Chat on WhatsApp"
   },
   "trustSection": {
-    "badge": "Authorized Türkiye Representative",
-    "title": "Educational Opportunity with TVO ILC — Ontario's Largest and Official Online High School",
-    "subtitle": "TVO ILC is Ontario's largest online high school — publicly funded and authorized by the Ontario Ministry of Education.",
-    "subtitleP2": "Students follow the genuine Ontario curriculum and graduate with the Ontario Secondary School Diploma (OSSD), recognized by universities around the world.",
-    "item1Title": "TVO ILC Authorized",
-    "item1Desc": "Officially authorized to administer TVO ILC courses to international students through Ontario's sub-licensing model.",
-    "item2Title": "Ontario Ministry of Education",
-    "item2Desc": "TVO ILC is designated by Ontario's Ministry of Education as its official distance learning program for secondary students.",
-    "item3Title": "OSSD — Globally Recognized",
-    "item3Desc": "The Ontario Secondary School Diploma is accepted by universities in Canada, the US, UK, Australia, Europe, and beyond.",
-    "item4Title": "Structured Student Support",
-    "item4Desc": "From prior learning assessment to personalized course planning and graduation monitoring — Catalyst Education's expert team is with you at every step of the way.",
-    "diplomaNote": "The OSSD is granted by TVO ILC upon successful completion of all requirements. Catalyst Education manages the administrative and support process as an authorized representative."
+    "title": "Behind a trusted diploma is a trusted institution.",
+    "intro": "Explore TVO ILC’s institutional standing and academic standards.",
+    "publicTitle": "Public education infrastructure",
+    "publicDesc": "An institutional structure verifiable through official Ontario government sources.",
+    "historyTitle": "A century of educational experience",
+    "historyDesc": "A distance education heritage dating back to 1926.",
+    "teachersTitle": "Certified teachers",
+    "teachersDesc": "Academic assessment based on Ontario standards.",
+    "integrityTitle": "Academic integrity",
+    "integrityDesc": "Structured assignments and supervised test procedures.",
+    "recordsTitle": "Verifiable records",
+    "recordsDesc": "Official transcripts and graduation processes.",
+    "supportTitle": "Local support in Türkiye",
+    "supportDesc": "Catalyst Education support from enrolment to graduation.",
+    "partnershipTitle": "How we work with TVO ILC",
+    "partnershipDesc": "Explore our institutional partnership and respective responsibilities.",
+    "officialTitle": "Official Ontario Government Source",
+    "officialDesc": "Verify TVO ILC’s role within the education system.",
+    "sourcesLabel": "Sources for the academic information",
+    "sourcehistory": "TVO ILC — educational heritage since 1926",
+    "sourceteachers": "Ontario Schools, section 10.4 — teachers and academic records",
+    "sourcelearning": "TVO ILC Global — learning and assessment model",
+    "badge": "Authorized Türkiye Representative"
   },
   "pathways": {
     "title": "Our Core Education Programs",
@@ -306,7 +321,7 @@
     "whatTitle": "What Is the OSSD?",
     "whatDesc1": "The Ontario Secondary School Diploma (OSSD) is the official high school leaving certificate issued by the Province of Ontario, Canada — recognized by universities worldwide. It is a high school diploma accepted in university applications in Canada and many other countries.",
     "whatDesc2": "Through TVO ILC — Ontario Ministry of Education's designated distance learning partner — international students can complete the required courses fully online, earning a diploma that opens doors to global universities.",
-    "whatDesc3": "Catalyst Education administers this pathway as an authorized representative, managing enrollment, course planning, prior learning assessment, and student support from start to graduation.",
+    "whatDesc3": "Catalyst Education provides enrolment coordination, course-plan monitoring and local student support. TVO ILC is responsible for formal prior learning assessment and credit decisions.",
     "whatDesc4": "Students can pursue a Canadian diploma while continuing at their current school — no relocation required.",
     "forWhoTitle": "Who Is This Program For?",
     "forWhoItem1Title": "Students Currently Enrolled in School",
@@ -329,18 +344,18 @@
     "step6Title": "Graduation & University Preparation",
     "step6Desc": "After completing all requirements, the OSSD is awarded by TVO ILC. Catalyst provides mentorship support for global university applications.",
     "diplomaValueTitle": "Why the OSSD Matters",
-    "diplomaValue1Title": "Accepted Worldwide",
-    "diplomaValue1Desc": "Universities in 100+ countries recognize the Ontario Secondary School Diploma as a valid high school credential for admission.",
+    "diplomaValue1Title": "An International Application Pathway",
+    "diplomaValue1Desc": "The OSSD is a secondary qualification that can be considered in international university applications. Admission depends on the institution, programme, mode of study and applicant’s academic profile.",
     "diplomaValue2Title": "Fully Online",
     "diplomaValue2Desc": "No relocation required. Students complete all coursework digitally through TVO ILC's platform from wherever they are.",
     "diplomaValue3Title": "Parallel to Existing Schooling",
-    "diplomaValue3Desc": "Students maintain their current school routine. The OSSD program runs in parallel — no disruption to their academic or social life.",
+    "diplomaValue3Desc": "Students can pursue OSSD courses alongside their current schooling. Additional study time, assignments and tests require a realistic plan.",
     "diplomaValue4Title": "Ministry of Education Backed",
     "diplomaValue4Desc": "TVO ILC is not a private certificate provider. It is the Ontario Ministry of Education's designated distance learning program.",
     "supportTitle": "How Catalyst Supports You",
-    "supportDesc": "Catalyst is not just an enrollment agent. We are an authorized administrative partner that manages every element of the student journey.",
+    "supportDesc": "Catalyst Education provides enrolment coordination, document preparation and local student support. Academic assessment and diploma decisions belong to TVO ILC.",
     "support1": "Enrollment coordination and documentation",
-    "support2": "Prior learning and transcript equivalency review",
+    "support2": "Document preparation and coordination for formal prior learning assessment",
     "support3": "Personalized academic pathway planning",
     "support4": "Ongoing student progress monitoring",
     "support5": "Local advisory and family communication",
@@ -348,7 +363,7 @@
     "disclaimerTitle": "Important Note",
     "disclaimerDesc": "Catalyst Education does not issue the OSSD. The diploma is awarded by TVO ILC upon successful fulfillment of all Ontario Ministry of Education requirements. Catalyst manages the administrative and support process as an authorized representative.",
     "advantageTitle": "A Canadian Diploma From Turkey — Made Possible",
-    "advantageDesc": "Some requirements of the Ontario Secondary School Diploma would normally require physical presence in Canada. Through Catalyst Education's Turkey representation, students can fulfill these requirements without leaving Turkey — continuing their current school routine while working toward a Canadian diploma.",
+    "advantageDesc": "Students can plan an OSSD pathway alongside their current schooling in Türkiye through TVO ILC’s online learning model. Workload, assessments and graduation requirements are considered individually.",
     "advantageBullet1": "Complete the full diploma process from Turkey",
     "advantageBullet2": "Mandatory credits fulfilled locally",
     "advantageBullet3": "Structured and secure progression",
@@ -356,17 +371,17 @@
     "trustBar2": "Diploma recognized in many countries",
     "trustBar3": "100% Online",
     "glanceTitle": "OSSD At a Glance",
-    "glanceDefinition": "OSSD is the official high school diploma issued in Ontario by the Ontario Ministry of Education.",
+    "glanceDefinition": "The OSSD is an official high school diploma based on Ontario’s graduation standards. In this pathway, TVO ILC awards the diploma once requirements are met.",
     "glanceLabel1": "Diploma Issuing Authority",
-    "glanceValue1": "Ontario Ministry of Education",
-    "glanceLabel2": "Recognized In",
-    "glanceValue2": "Canada, USA, UK, Europe & 100+ countries",
+    "glanceValue1": "TVO Independent Learning Centre (TVO ILC)",
+    "glanceLabel2": "University Applications",
+    "glanceValue2": "Requirements vary by university and programme",
     "glanceLabel3": "Delivery",
     "glanceValue3": "100% Online",
     "glanceSub3": "Via TVO ILC Online Learning Platform",
     "glanceLabel4": "Duration",
-    "glanceValue4": "Parallel to the student's current high school graduation",
-    "glanceSub4": "Determined through prior learning assessment",
+    "glanceValue4": "Varies with the student’s credit and study plan",
+    "glanceSub4": "Subject to formal assessment and remaining requirements",
     "glanceLabel5": "Key Advantage",
     "glanceValue5": "Students can complete the Canadian diploma process without leaving Turkey or in Canada.",
     "glanceLabel6": "CATALYST EDUCATION'S ROLE",
@@ -680,5 +695,32 @@
     "alwaysActive": "Always active",
     "cookiePreferences": "Cookie Preferences",
     "privacyPolicy": "Privacy Policy"
+  },
+  "featuredResearch": {
+    "eyebrow": "Featured research guide",
+    "published": "Published:",
+    "byline": "Catalyst Education · A sourced education guide",
+    "description": "What should families ask when evaluating an OSSD programme? Explore institutional authority, academic assessment and university admissions policies through official sources and independent reporting.",
+    "cta": "Read the research guide"
+  },
+  "academicReview": {
+    "eyebrow": "Plan your first step with us",
+    "title": "Free academic preliminary review",
+    "description": "Share your student’s grade, current studies and goals. Discuss the potential OSSD workload, study plan and next steps with our team.",
+    "scope": "This is an advisory preliminary review by Catalyst Education. It is separate from TVO ILC’s formal Prior Learning Assessment and Recognition (PLAR) process and does not determine equivalent credits, graduation timing or admission."
+  },
+  "diplomaResponsibilities": {
+    "eyebrow": "Clear responsibilities",
+    "title": "TVO ILC provides the academic pathway; Catalyst Education provides local student support",
+    "academicTitle": "TVO ILC · Academic responsibilities",
+    "academic1": "Course content, teacher assessment and academic grading.",
+    "academic2": "Formal prior learning / PLAR assessment and credit decisions.",
+    "academic3": "Awarding the OSSD when graduation requirements are met, and official academic records.",
+    "localTitle": "Catalyst Education · Local support",
+    "local1": "Enrolment coordination and document preparation for assessment.",
+    "local2": "Study-plan monitoring based on academic decisions, and guidance through the process.",
+    "local3": "Family communication and guidance on the university application process.",
+    "scope": "Catalyst Education’s preliminary review does not replace TVO ILC’s formal PLAR assessment or credit decisions. Local guidance does not include grading or diploma-granting authority. Universities make their own admission decisions.",
+    "source": "Source: Government of Ontario — TVO’s credit and diploma authority"
   }
 }

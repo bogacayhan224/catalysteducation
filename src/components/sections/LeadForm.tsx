@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import { useTranslations, useLocale } from "next-intl";
 import { useRouter } from "next/navigation";
 import { CheckCircle, MessageCircle, AlertCircle } from "lucide-react";
@@ -36,7 +36,6 @@ function trackEvent(name: string, properties?: Record<string, unknown>) {
   if (typeof window !== "undefined" && (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag) {
     (window as unknown as { gtag: (...args: unknown[]) => void }).gtag("event", name, properties);
   }
-  // eslint-disable-next-line no-console
   console.log("[track]", name, properties);
 }
 
@@ -76,6 +75,7 @@ export function LeadForm({
   requireGrade = false,
 }: LeadFormProps) {
   const t = useTranslations("leadForm");
+  const formId = useId();
   const locale = useLocale();
   const whatsapp = useTranslations("whatsapp");
   const router = useRouter();
@@ -200,10 +200,11 @@ export function LeadForm({
       <form onSubmit={handleSubmit} noValidate className="space-y-4">
         {/* Parent Name */}
         <div>
-          <label className="block text-sm font-medium text-warm-700 mb-1">
+          <label htmlFor={`${formId}-parentName`} className="block text-sm font-medium text-warm-700 mb-1">
             {t("parentName")} <span className="text-brand-500">*</span>
           </label>
           <input
+            id={`${formId}-parentName`}
             type="text"
             placeholder={t("parentNamePlaceholder")}
             value={formData.parentName}
@@ -215,11 +216,12 @@ export function LeadForm({
 
         {/* Phone with country code */}
         <div>
-          <label className="block text-sm font-medium text-warm-700 mb-1">
+          <label htmlFor={`${formId}-phone`} className="block text-sm font-medium text-warm-700 mb-1">
             {t("phone")} <span className="text-brand-500">*</span>
           </label>
           <div className={`flex h-11 rounded-xl border overflow-hidden focus-within:ring-2 focus-within:ring-brand-300 focus-within:border-brand-400 transition ${errors.phone ? "border-brand-300 bg-brand-50/50" : "border-warm-300"}`}>
             <select
+              aria-label={t("countryCode")}
               value={formData.countryCode}
               onChange={(e) => setFormData((f) => ({ ...f, countryCode: e.target.value }))}
               className="bg-warm-200/70 border-r border-warm-300 pl-3 pr-1 text-sm text-warm-800 focus:outline-none flex-shrink-0"
@@ -229,6 +231,7 @@ export function LeadForm({
               ))}
             </select>
             <input
+              id={`${formId}-phone`}
               type="tel"
               placeholder={t("phonePlaceholder")}
               value={formData.phone}
@@ -241,10 +244,11 @@ export function LeadForm({
 
         {/* Program Type */}
         <div>
-          <label className="block text-sm font-medium text-warm-700 mb-1">
+          <label htmlFor={`${formId}-programType`} className="block text-sm font-medium text-warm-700 mb-1">
             {t("programType")} <span className="text-brand-500">*</span>
           </label>
           <select
+            id={`${formId}-programType`}
             value={formData.programType}
             onChange={(e) => setFormData((f) => ({ ...f, programType: e.target.value }))}
             className={`w-full h-11 rounded-xl border px-4 text-sm text-warm-800 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:border-brand-400 transition ${errors.programType ? "border-brand-300 bg-brand-50/50" : "border-warm-300 bg-warm-100/80"}`}
@@ -259,8 +263,8 @@ export function LeadForm({
             <div className="mt-2 flex items-start gap-2.5 rounded-xl bg-trust-50 border border-trust-200 px-3.5 py-2.5">
               <span className="text-base leading-none mt-0.5">🇨🇦</span>
               <p className="text-xs text-trust-700 leading-relaxed">
-                <span className="font-semibold">Çift diploma fırsatı:</span>{" "}
-                Türkiye'deki lise eğitimine devam ederken Kanada diploması kazanılır. Her iki diploma da geçerli kalır.
+                <span className="font-semibold">{t("dualDiplomaTitle")}</span>{" "}
+                {t("dualDiplomaNote")}
               </p>
             </div>
           )}
@@ -268,11 +272,12 @@ export function LeadForm({
 
         {/* Email */}
         <div>
-          <label className="block text-sm font-medium text-warm-700 mb-1">
-            {requireEmail ? t("email").replace(" (isteğe bağlı)", "") : t("email")}
+          <label htmlFor={`${formId}-email`} className="block text-sm font-medium text-warm-700 mb-1">
+            {requireEmail ? t("emailRequired") : t("email")}
             {requireEmail && <span className="text-brand-500"> *</span>}
           </label>
           <input
+            id={`${formId}-email`}
             type="email"
             placeholder={t("emailPlaceholder")}
             value={formData.email}
@@ -284,11 +289,12 @@ export function LeadForm({
 
         {/* Grade */}
         <div>
-          <label className="block text-sm font-medium text-warm-700 mb-1">
-            {requireGrade ? t("grade").replace(" (isteğe bağlı)", "") : t("grade")}
+          <label htmlFor={`${formId}-grade`} className="block text-sm font-medium text-warm-700 mb-1">
+            {requireGrade ? t("gradeRequired") : t("grade")}
             {requireGrade && <span className="text-brand-500"> *</span>}
           </label>
           <select
+            id={`${formId}-grade`}
             value={formData.grade}
             onChange={(e) => setFormData((f) => ({ ...f, grade: e.target.value }))}
             className={`w-full h-11 rounded-xl border px-4 text-sm text-warm-800 focus:outline-none focus:ring-2 focus:ring-brand-300 focus:border-brand-400 transition ${errors.grade ? "border-brand-300 bg-brand-50/50" : "border-warm-300 bg-warm-100/80"}`}

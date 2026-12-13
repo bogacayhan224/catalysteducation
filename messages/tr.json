@@ -31,9 +31,9 @@
   "hero": {
     "badge": "Ontario uzaktan eğitim kurumu TVO ILC • Türkiye yetkili idari temsilcisi",
     "title": "Türkiye'deki eğitimine devam ederken",
-    "titleHighlight": "Kanada lise diploması sahibi ol",
-    "subtitle": "Öğrenciler mevcut okul düzenini korurken, Ontario standartlarında ilerler. Program tamamen online yürütülür ve akademik süreç planlı şekilde ilerler.",
-    "ctaPrimary": "Ücretsiz Danışmanlık Al",
+    "titleHighlight": "Kanada lise diploması sahibi ol.",
+    "subtitle": "Ontario Eğitim Bakanlığı'nın görevlendirdiği uzaktan eğitim ortağı TVO ILC ile Kanada lise diplomasına uzanan güvenilir bir akademik yolculuk. Türkiye'deki okulundan ayrılmadan, kişiselleştirilmiş eğitim planı ve yerel öğrenci desteğiyle.",
+    "ctaPrimary": "Ücretsiz Akademik Ön Değerlendirme",
     "ctaWhatsApp": "WhatsApp'tan Bilgi Al",
     "ctaSecondary": "Program Nasıl İşliyor?",
     "trustItem1": "Resmi Ontario Eğitim Sistemi",
@@ -73,7 +73,12 @@
     "phoneInvalid": "Lütfen geçerli bir telefon numarası girin.",
     "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
     "programRequired": "Lütfen bir program seçin.",
-    "privacyRequired": "Devam etmek için kişisel veri onayını vermelisiniz."
+    "privacyRequired": "Devam etmek için kişisel veri onayını vermelisiniz.",
+    "dualDiplomaTitle": "Çift diploma yolu:",
+    "dualDiplomaNote": "Mevcut okul eğitimiyle birlikte OSSD hedeflenebilir. Ek ders yükü ve mezuniyet koşulları öğrenciye göre planlanır.",
+    "countryCode": "Ülke telefon kodu",
+    "emailRequired": "E-posta",
+    "gradeRequired": "Öğrencinin Sınıfı"
   },
   "problem": {
     "title": "Ailelerin Karşılaştığı Gerçek Sorunlar",
@@ -125,7 +130,7 @@
     "features": {
       "international": {
         "title": "Türkiye'deki Okuluna Devam",
-        "description": "Öğrenci mevcut okul düzenini korurken Kanada lise diplomasına yönelik akademik yolunu eş zamanlı sürdürür. Sosyal ve eğitim hayatından kopmadan ilerler."
+        "description": "Öğrenci mevcut okuluna devam ederken Kanada diploma yolunu paralel sürdürebilir. Ek ders yükü ve çalışma zamanı birlikte planlanır."
       },
       "remote": {
         "title": "Tamamen Online Yapı",
@@ -154,11 +159,11 @@
       {
         "title": "Transkript ve Müfredat İncelemesi",
         "desc1": "Öğrencinin mevcut transkripti ve bulunduğu okulun müfredatı detaylı şekilde incelenir.",
-        "desc2": "Hangi derslerin sayılacağı ve mezuniyet için hangi derslerin alınması gerektiği belirlenir."
+        "desc2": "Catalyst Education belgeleri hazırlamaya yardımcı olur; resmî kredi denkliği kararını TVO ILC verir."
       },
       {
         "title": "Denklik ve Akademik Planlama",
-        "desc1": "Yapılan değerlendirme sonucunda öğrencinin Kanada Lise Diploması için gerekli kredi planı oluşturulur.",
+        "desc1": "TVO ILC’nin resmî değerlendirmesine göre öğrencinin tamamlaması gereken dersler için bir plan oluşturulur.",
         "desc2": "Bu plan tamamen öğrencinin akademik geçmişine göre kişiselleştirilir."
       },
       {
@@ -173,7 +178,7 @@
       },
       {
         "title": "Mezuniyet",
-        "desc1": "Gerekli dersleri başarıyla tamamlayan öğrenciler Ontario Lise Diploması almaya hak kazanır.",
+        "desc1": "Tüm geçerli mezuniyet gerekliliklerini karşılayan öğrencilere OSSD, TVO ILC tarafından verilir.",
         "desc2": ""
       }
     ]
@@ -220,19 +225,29 @@
     "ctaText": "WhatsApp'tan Yaz"
   },
   "trustSection": {
-    "badge": "Yetkili Türkiye Temsilciliği",
-    "title": "Ontario'nun En Büyük ve Resmi Online Lisesi TVO ILC ile Eğitim Fırsatı",
-    "subtitle": "TVO ILC, Ontario Eyalet Milli Eğitim Bakanlığı tarafından yetkilendirilmiş ve kamu tarafından desteklenen Ontario'nun en büyük online lisesidir.",
-    "subtitleP2": "Öğrenciler, gerçek Ontario müfredatına göre eğitim alır ve dünya genelinde tanınan Ontario Lise Diploması (OSSD) ile mezun olurlar.",
-    "item1Title": "TVO ILC Yetkili Temsilci",
-    "item1Desc": "Ontario'nun alt lisanslama modeli kapsamında uluslararası öğrencilere TVO ILC derslerini sunmak için resmi olarak yetkilendirilmiş.",
-    "item2Title": "Ontario Eğitim Bakanlığı",
-    "item2Desc": "TVO ILC, Ontario Eğitim Bakanlığı tarafından ortaöğretim öğrencileri için resmi uzaktan öğrenim programı olarak belirlenmiştir.",
-    "item3Title": "OSSD — Dünya Genelinde Tanınan",
-    "item3Desc": "Ontario Lise Diploması; Kanada, ABD, İngiltere, Avustralya, Avrupa ve dünyanın dört bir yanındaki üniversiteler tarafından kabul edilmektedir.",
-    "item4Title": "Yapılandırılmış Öğrenci Desteği",
-    "item4Desc": "Önceki öğrenim değerlendirmesinden kişiselleştirilmiş ders planlamasına ve mezuniyet takibine kadar her adımda Catalyst Education'ın uzman ekibi ile yanınızdayız.",
-    "diplomaNote": "OSSD, tüm gerekliliklerin başarıyla tamamlanmasının ardından TVO ILC tarafından verilir. Catalyst Education, yetkili bir temsilci olarak idari ve destek sürecini yönetir."
+    "title": "Güvenilir bir diplomanın arkasında güvenilir bir kurum vardır.",
+    "intro": "TVO ILC'nin kurumsal yapısını ve akademik standartlarını keşfedin.",
+    "publicTitle": "Kamusal eğitim altyapısı",
+    "publicDesc": "Ontario hükümetinin resmî kaynaklarıyla doğrulanabilir kurumsal yapı.",
+    "historyTitle": "Bir asırlık eğitim geçmişi",
+    "historyDesc": "1926'ya uzanan uzaktan eğitim deneyimi.",
+    "teachersTitle": "Sertifikalı öğretmenler",
+    "teachersDesc": "Ontario standartlarına dayanan akademik değerlendirme.",
+    "integrityTitle": "Akademik dürüstlük",
+    "integrityDesc": "Yapılandırılmış ödev ve gözetmenli sınav süreçleri.",
+    "recordsTitle": "Doğrulanabilir kayıtlar",
+    "recordsDesc": "Resmî transkript ve mezuniyet süreçleri.",
+    "supportTitle": "Türkiye'de yerel destek",
+    "supportDesc": "Kayıttan mezuniyete kadar Catalyst Education desteği.",
+    "partnershipTitle": "TVO ILC ile çalışma modelimiz",
+    "partnershipDesc": "Kurumsal iş ortaklığımızı ve sorumluluklarımızı inceleyin.",
+    "officialTitle": "Ontario Hükümeti Resmî Kaynağı",
+    "officialDesc": "TVO ILC'nin eğitim sistemindeki rolünü doğrulayın.",
+    "sourcesLabel": "Akademik bilgilerin kaynakları",
+    "sourcehistory": "TVO ILC — 1926’dan bugüne eğitim geçmişi",
+    "sourceteachers": "Ontario Schools, bölüm 10.4 — öğretmenler ve akademik kayıtlar",
+    "sourcelearning": "TVO ILC Global — öğrenme ve değerlendirme modeli",
+    "badge": "Yetkili Türkiye Temsilciliği"
   },
   "pathways": {
     "title": "Ana Eğitim Programlarımız",
@@ -306,7 +321,7 @@
     "whatTitle": "OSSD Nedir?",
     "whatDesc1": "Ontario Lise Diploması (OSSD), Kanada'nın Ontario eyaletinde verilen ve dünya genelinde üniversiteler tarafından tanınan resmi lise mezuniyet belgesidir. Kanada başta olmak üzere birçok ülkede üniversite başvurularında kabul gören bir lise diplomasıdır.",
     "whatDesc2": "Ontario Eyalet Milli Eğitim Bakanlığı'nın uzaktan öğrenim yürütücü kurumu TVO ILC aracılığıyla uluslararası öğrenciler, tüm dersleri tamamen online tamamlayarak küresel üniversitelere kapı açan bir diploma kazanabilir.",
-    "whatDesc3": "Catalyst Education, bu süreci yetkili bir temsilci olarak yönetir; kayıt, ders planlaması, önceki öğrenim değerlendirmesi ve öğrenci desteğini başlangıçtan mezuniyete kadar üstlenir.",
+    "whatDesc3": "Catalyst Education kayıt koordinasyonu, ders planı takibi ve yerel öğrenci desteği sunar. Önceki öğrenimin resmî değerlendirmesi ve kredi kararları TVO ILC’ye aittir.",
     "whatDesc4": "Öğrenciler mevcut okullarına devam ederken aynı anda Kanada diploması alabilir.",
     "forWhoTitle": "Bu Program Kimler İçin Uygun?",
     "forWhoItem1Title": "Türkiye'de Okula Devam Eden Öğrenciler",
@@ -329,18 +344,18 @@
     "step6Title": "Mezuniyet & Üniversite Hazırlığı",
     "step6Desc": "Tüm gereklilikler tamamlandıktan sonra OSSD, TVO ILC tarafından verilir. Catalyst Education, küresel üniversite başvuruları için mentorluk desteği sağlar.",
     "diplomaValueTitle": "OSSD Neden Önemli?",
-    "diplomaValue1Title": "Dünya Genelinde Kabul Görür",
-    "diplomaValue1Desc": "100'den fazla ülkedeki üniversiteler Ontario Lise Diplomasını geçerli bir lise sertifikası olarak kabul etmektedir.",
+    "diplomaValue1Title": "Uluslararası Başvuru Yolu",
+    "diplomaValue1Desc": "OSSD, uluslararası üniversite başvurularında değerlendirilebilen bir lise yeterliliğidir. Kabul; üniversite, bölüm, eğitim modeli ve öğrencinin akademik koşullarına bağlıdır.",
     "diplomaValue2Title": "Tamamen Online",
     "diplomaValue2Desc": "Yer değiştirme gerekmez. Öğrenciler tüm ders çalışmalarını nerede olurlarsa olsun TVO ILC platformu üzerinden dijital olarak tamamlar.",
     "diplomaValue3Title": "Mevcut Eğitimle Paralel",
-    "diplomaValue3Desc": "Öğrenciler mevcut okul düzenlerini sürdürür. OSSD programı paralel olarak yürütülür — akademik veya sosyal hayatlarında herhangi bir aksaklık yaşanmaz.",
+    "diplomaValue3Desc": "Öğrenci mevcut okuluna devam ederken OSSD derslerini paralel yürütebilir. Ek çalışma zamanı, ödevler ve sınavlar için gerçekçi bir plan gerekir.",
     "diplomaValue4Title": "Eğitim Bakanlığı Destekli",
     "diplomaValue4Desc": "TVO ILC özel bir sertifika sağlayıcısı değildir. Ontario Eğitim Bakanlığı'nın belirlediği resmi uzaktan öğrenim programıdır.",
     "supportTitle": "Catalyst Education Size Nasıl Destek Olur?",
-    "supportDesc": "Catalyst Education yalnızca bir kayıt aracısı değildir. Öğrencinin yolculuğunun her unsurunu yöneten yetkili bir idari ortaktır.",
+    "supportDesc": "Catalyst Education, kayıt koordinasyonu, belge hazırlığı ve yerel öğrenci desteği sunar. Akademik değerlendirme ve diploma kararları TVO ILC’ye aittir.",
     "support1": "Kayıt koordinasyonu ve dokümantasyon",
-    "support2": "Önceki öğrenim ve transkript denklik incelemesi",
+    "support2": "Resmî önceki öğrenim değerlendirmesi için belge hazırlığı ve koordinasyon",
     "support3": "Kişiselleştirilmiş akademik yol planlaması",
     "support4": "Sürekli öğrenci ilerleme takibi",
     "support5": "Yerel danışmanlık ve aile iletişimi",
@@ -348,7 +363,7 @@
     "disclaimerTitle": "Önemli Not",
     "disclaimerDesc": "Catalyst Education OSSD vermez. Diploma, tüm Ontario Eğitim Bakanlığı gerekliliklerinin başarıyla karşılanmasının ardından TVO ILC tarafından verilir. Catalyst Education, yetkili bir temsilci olarak idari ve destek sürecini yönetir.",
     "advantageTitle": "Türkiye'den Kanada Diploması Mümkün",
-    "advantageDesc": "Ontario Lise Diploması kapsamında yer alan bazı zorunlu gereklilikler normalde Kanada'da fiziksel olarak bulunmayı gerektirir. Catalyst Education'ın Türkiye temsilciliği sayesinde, öğrenciler bu süreçleri Türkiye'den ayrılmadan tamamlayabilir. Böylece öğrenciniz, yurt dışına gitmeden Kanada diplomasına ulaşırken aynı zamanda mevcut okul düzenine devam edebilir.",
+    "advantageDesc": "Öğrenci, TVO ILC’nin online öğrenme modeliyle OSSD hedefini Türkiye’deki eğitimiyle birlikte planlayabilir. Ders yükü, değerlendirmeler ve mezuniyet gereklilikleri öğrenciye göre ele alınır.",
     "advantageBullet1": "Kanada'ya gitmeden diploma süreci",
     "advantageBullet2": "Türkiye'den tamamlanabilen zorunlu krediler",
     "advantageBullet3": "Güvenli ve planlı ilerleme",
@@ -356,17 +371,17 @@
     "trustBar2": "Dünya genelinde tanınan diploma",
     "trustBar3": "%100 Online",
     "glanceTitle": "OSSD'ye Genel Bakış",
-    "glanceDefinition": "OSSD, Ontario'da verilen resmi lise diplomasıdır ve Ontario Eğitim Bakanlığı tarafından verilir.",
+    "glanceDefinition": "OSSD, Ontario’nun mezuniyet standartlarına dayanan resmî lise diplomasıdır. Bu programda diploma, gereklilikler tamamlandığında TVO ILC tarafından verilir.",
     "glanceLabel1": "Diploma Veren Kurum",
-    "glanceValue1": "Ontario Eyalet Milli Eğitim Bakanlığı",
-    "glanceLabel2": "Tanındığı Yerler",
-    "glanceValue2": "Kanada, ABD, İngiltere, Avrupa ve 100+ ülke",
+    "glanceValue1": "TVO Independent Learning Centre (TVO ILC)",
+    "glanceLabel2": "Üniversite Başvuruları",
+    "glanceValue2": "Kabul koşulları üniversite ve bölüme göre değişir",
     "glanceLabel3": "Eğitim Formatı",
     "glanceValue3": "%100 Online Eğitim",
     "glanceSub3": "TVO ILC Online Eğitim Platformu üzerinden",
     "glanceLabel4": "Süre",
-    "glanceValue4": "Öğrencinin mevcut lise mezuniyeti ile paralel",
-    "glanceSub4": "Önceki eğitim değerlendirmesi ile netleşir",
+    "glanceValue4": "Öğrencinin kredi ve çalışma planına göre değişir",
+    "glanceSub4": "Resmî değerlendirme ve tamamlanacak gerekliliklere bağlıdır",
     "glanceLabel5": "En Büyük Avantaj",
     "glanceValue5": "Öğrenciler ister Türkiye'den ayrılmadan ister Kanada'da Kanada lise diploması sürecini tamamlayabilir.",
     "glanceLabel6": "CATALYST EDUCATION'IN ROLÜ",
@@ -680,5 +695,32 @@
     "alwaysActive": "Her zaman aktif",
     "cookiePreferences": "Çerez Tercihleri",
     "privacyPolicy": "Gizlilik Politikası"
+  },
+  "featuredResearch": {
+    "eyebrow": "Öne çıkan araştırma rehberi",
+    "published": "Yayın:",
+    "byline": "Catalyst Education · Kaynaklandırılmış eğitim rehberi",
+    "description": "Bir OSSD programını değerlendirirken hangi sorular sorulmalı? Kurumsal yetki, akademik değerlendirme ve üniversitelerin kabul politikalarını resmî kaynaklar ve bağımsız yayınlar üzerinden inceleyin.",
+    "cta": "Araştırma rehberini okuyun"
+  },
+  "academicReview": {
+    "eyebrow": "İlk adımı birlikte planlayalım",
+    "title": "Ücretsiz akademik ön değerlendirme",
+    "description": "Öğrencinizin sınıfını, mevcut eğitimini ve hedeflerini paylaşın. Ekibimizle OSSD yolunun olası ders yükünü, çalışma planını ve sonraki adımlarını görüşün.",
+    "scope": "Bu görüşme Catalyst Education’ın yönlendirme amaçlı ön değerlendirmesidir. Resmî TVO ILC PLAR (önceki öğrenmenin değerlendirilmesi ve tanınması) işlemi değildir; kredi denkliği, mezuniyet süresi veya kabul kararı vermez."
+  },
+  "diplomaResponsibilities": {
+    "eyebrow": "Açık sorumluluklar",
+    "title": "Akademik sağlayıcı TVO ILC, yerel öğrenci destek ortağı Catalyst Education",
+    "academicTitle": "TVO ILC · Akademik süreç",
+    "academic1": "Ders içerikleri, öğretmen değerlendirmeleri ve akademik notlandırma.",
+    "academic2": "Resmî önceki öğrenim / PLAR değerlendirmesi ve kredi kararları.",
+    "academic3": "Mezuniyet gereklilikleri karşılandığında OSSD’nin verilmesi ve resmî akademik kayıtlar.",
+    "localTitle": "Catalyst Education · Yerel destek",
+    "local1": "Kayıt koordinasyonu ve değerlendirme için belge hazırlığı.",
+    "local2": "Akademik kararlara göre çalışma planının takibi ve öğrenciye süreç rehberliği.",
+    "local3": "Aile iletişimi ve üniversite başvuru sürecine yönelik yönlendirme.",
+    "scope": "Catalyst Education’ın ön değerlendirmesi, TVO ILC’nin resmî PLAR ve kredi kararlarının yerine geçmez. Yerel rehberlik notlandırma veya diploma verme yetkisi içermez. Kabul kararını başvurulan üniversite verir.",
+    "source": "Kaynak: Ontario hükümeti — TVO’nun kredi ve diploma yetkisi"
   }
 }

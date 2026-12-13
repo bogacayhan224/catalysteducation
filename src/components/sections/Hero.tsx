@@ -41,7 +41,6 @@ function trackEvent(name: string, properties?: Record<string, unknown>) {
   if (typeof window !== "undefined" && (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag) {
     (window as unknown as { gtag: (...args: unknown[]) => void }).gtag("event", name, properties);
   }
-  // eslint-disable-next-line no-console
   console.log("[track]", name, properties);
 }
 
@@ -71,7 +70,7 @@ export function Hero() {
       <div className="absolute top-1/2 left-1/2 w-[360px] h-[360px] bg-warm-100/60 rounded-full blur-2xl -translate-x-1/2 -translate-y-1/2 pointer-events-none" />
 
       <div className="container relative z-10 px-4 md:px-6 mx-auto max-w-[1280px]">
-        <div className="grid lg:grid-cols-[3fr_2fr] gap-12 lg:gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-12 lg:gap-16 items-center">
 
           {/* LEFT: copy — 60% */}
           <div className="flex flex-col gap-7">
@@ -103,6 +102,12 @@ export function Hero() {
 
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
+              <a
+                href="#academic-review"
+                className="inline-flex min-h-12 items-center justify-center rounded-full bg-brand-500 px-6 py-3 text-sm font-semibold text-white hover:bg-brand-600 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-500"
+              >
+                {t("ctaPrimary")}
+              </a>
               <a
                 href={whatsappUrl}
                 target="_blank"
