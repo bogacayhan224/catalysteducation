@@ -8,11 +8,14 @@ export default function ContactPage() {
   const t = useTranslations("contact");
   const locale = useLocale();
 
-  const mapsUrl = "https://maps.google.com/?q=173+Kingston+Rd+Toronto+ON+M4L+1T4+Canada";
-  const mapsEmbedUrl = `https://www.google.com/maps?q=173+Kingston+Rd+Toronto+ON+M4L+1T4+Canada&output=embed&z=16&hl=${locale}`;
+  const mapsUrl = "https://maps.google.com/?q=2180+Yonge+St+Toronto+ON+M4S+2B9+Canada";
+  const mapsEmbedUrl = `https://www.google.com/maps?q=2180+Yonge+St+Toronto+ON+M4S+2B9+Canada&output=embed&z=16&hl=${locale}`;
   const linkedinUrl = "https://www.linkedin.com/company/catalyst-education-ca";
   const instagramUrl = "https://www.instagram.com/thecatalysteducation/";
-  const phoneRaw = "+905334702735";
+  const phones = [
+    { flag: "🇨🇦", country: locale === "tr" ? "Kanada" : "Canada", number: t("canadaPhoneNumber"), raw: "+16475615829" },
+    { flag: "🇹🇷", country: locale === "tr" ? "Türkiye" : "Turkey", number: t("phoneNumber"), raw: "+905334702735" },
+  ];
 
   return (
     <div className="flex flex-col min-h-screen">
@@ -82,10 +85,22 @@ export default function ContactPage() {
                   <p className="text-[11px] font-semibold text-warm-500 uppercase tracking-widest mb-2">
                     {t("phoneCardTitle")}
                   </p>
-                  <p className="text-sm font-medium text-warm-800">{t("phoneNumber")}</p>
+                  <div className="flex flex-col gap-3">
+                    {phones.map((phone) => (
+                      <a
+                        key={phone.raw}
+                        href={`tel:${phone.raw}`}
+                        aria-label={`${phone.country}: ${phone.number}`}
+                        className="flex items-center gap-2 text-sm font-medium text-warm-800 hover:text-trust-500 transition-colors"
+                      >
+                        <span aria-hidden="true" className="shrink-0">{phone.flag}</span>
+                        <span>{phone.number}</span>
+                      </a>
+                    ))}
+                  </div>
                 </div>
                 <a
-                  href={`tel:${phoneRaw}`}
+                  href={`tel:${phones[0].raw}`}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-trust-500 hover:text-trust-600 transition-colors"
                 >
                   {t("phoneCallCta")}
